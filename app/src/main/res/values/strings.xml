@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Tracker</string>
+    <string name="service_name">Tracker Service</string>
+    <string name="title_activity_settings">Settings</string>
+    
+    <!-- UI Strings -->
+    <string name="start_tracker">Start Tracker</string>
+    <string name="stop_tracker">Stop Tracker</string>
+    <string name="open_settings">Settings</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="status_running">Status: Running</string>
+    
+    <!-- Settings Keys & Titles -->
+    <string name="pref_category_mqtt">MQTT Configuration</string>
+    <string name="pref_mqtt_uri">Broker URI</string>
+    <string name="pref_mqtt_client_id">Client ID</string>
+    <string name="pref_mqtt_username">Username</string>
+    <string name="pref_mqtt_password">Password</string>
+    <string name="pref_mqtt_topic">Topic</string>
+    
+    <string name="pref_category_app">App Configuration</string>
+    <string name="pref_tenant">Tenant</string>
+    <string name="pref_branch">Branch</string>
+    <string name="pref_interval">Update Interval (seconds)</string>
+    
+    <!-- Defaults -->
+    <string name="default_mqtt_uri">tcp://mqtt.example.com:1883</string>
+    <string name="default_mqtt_client_id">android_tracker</string>
+    <string name="default_interval">10</string>
+</resources>
