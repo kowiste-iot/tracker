@@ -33,7 +33,7 @@ This is a native Android application (Kotlin) that tracks GPS and Sensor data (A
     - If not prompted immediately, press "Start Tracker" to trigger permission requests.
 2.  **Configuration**:
     - Click **Settings**.
-    - Enter your MQTT Broker URI (e.g., `tcp://broker.hivemq.com:1883`).
+    - Enter your MQTT Broker URI (e.g., `tcp://broker.hivemq.com:1883` or `ssl://broker.hivemq.com:8883` for secure connection).
     - Enter Topic (e.g., `devices/my-device/data`).
     - Enter Tenant/Branch info.
     - Click **Save**.

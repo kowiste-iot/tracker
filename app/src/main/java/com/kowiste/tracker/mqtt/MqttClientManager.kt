@@ -27,6 +27,14 @@ class MqttClientManager(private val context: Context) {
             options.isCleanSession = false
             options.connectionTimeout = 10
             options.keepAliveInterval = 60
+            
+            if (uri.startsWith("ssl://") || uri.startsWith("tls://") || uri.startsWith("tcps://")) {
+                try {
+                    options.socketFactory = javax.net.ssl.SSLSocketFactory.getDefault()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Error setting SSL Socket Factory", e)
+                }
+            }
 
             mqttClient!!.connect(options, null, object : IMqttActionListener {
                 override fun onSuccess(asyncActionToken: IMqttToken?) {
